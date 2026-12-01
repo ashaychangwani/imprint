@@ -1,0 +1,33 @@
+{
+  "toolName": "check_domain_availability",
+  "intent": {
+    "description": "Check supplied full domain names and return the site's literal availability and trust states."
+  },
+  "parameters": [
+    {
+      "name": "domains",
+      "type": "string",
+      "description": "Comma-separated full domain names to check, such as wickedfast.net,getwickedfast.com. Trim whitespace, lowercase names and omit empty CSV entries while preserving order."
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "recordingRequestSeq": 122,
+      "url": "https://instantdomainsearch.com/services/check?names=${param.domains}",
+      "headers": {
+        "accept": "application/json"
+      },
+      "effect": "safe"
+    }
+  ],
+  "site": "instant-domain-search",
+  "requestTransformModule": "./request-transform.ts",
+  "parserModule": "./parser.ts",
+  "limitations": [
+    {
+      "feature": "Verification scope",
+      "reason": "The recorded 18-domain aggregate group is verified. Other domain groups and arbitrary TLD breadth are unproven; availability states do not establish registration, ownership or purchase guarantees."
+    }
+  ]
+}

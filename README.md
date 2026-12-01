@@ -555,6 +555,7 @@ Other examples:
 
 | Example | Description |
 |:--|:--|
+| [**instant-domain-search**](examples/instant-domain-search) | Domain availability and related suggestions |
 | [**southwest**](examples/southwest) | Live fare search — defeats Akamai bot detection |
 | [**discoverandgo**](examples/discoverandgo) | Authenticated booking via per-site credential store |
 | [**echo**](examples/echo) | MCP smoke-test fixture |
