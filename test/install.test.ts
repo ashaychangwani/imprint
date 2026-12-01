@@ -368,6 +368,10 @@ export async function searchBrowserSite() {
         ],
       },
       {
+        site: 'instant-domain-search',
+        toolNames: ['check_domain_availability', 'search_domain_suggestions'],
+      },
+      {
         site: 'southwest',
         toolNames: [
           'get_account_details',
